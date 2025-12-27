@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1766812084 source:c:\users\sofia\downloads\tubes\alchemist.cpp
+	"alchemist.h"
+
+1766811535 c:\users\sofia\downloads\tubes\alchemist.h
+	<iostream>
+
+1766810921 source:c:\users\sofia\downloads\tubes\main.cpp
+	"alchemist.h"
+
